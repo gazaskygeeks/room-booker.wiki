@@ -1,1 +1,1 @@
-Welcome to the room-booker wiki!
+> In the GSG office there are many meeting rooms that members can book. Currently it is done ad-hoc, but this can lead to chaos. We want to build a website that GSG members can login and book rooms, on a first come first serve basis. Ideally there should be an admin view where GSG staff can create account and cancel reservations.
