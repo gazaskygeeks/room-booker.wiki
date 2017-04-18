@@ -1,0 +1,3 @@
+- As a person with a Google account, I want to register and log into $APP using that Google account, and have user privileges.
+- As a person with a `@gazaskygeeks.com` email address, I want to register and log into $APP using that Google account, and have admin privileges.
+- ...
