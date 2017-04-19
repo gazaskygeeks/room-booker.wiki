@@ -14,5 +14,5 @@
 ![](https://scontent.fjrs2-1.fna.fbcdn.net/v/t34.0-12/18052809_812499265571903_455455787_n.png?oh=4670c872a3535250ca35ab44b468ac86&oe=58F96576)
 
 ### after selecting the date it will redirect to the reservation page and he can choose the time and confirm it.
-![](https://scontent.fjrs2-1.fna.fbcdn.net/v/t34.0-12/18035014_812506092237887_1199212099_n.png?oh=83040b2c65bace86e8a58658038f16cb&oe=58F9D70B)
+![](https://scontent.fjrs2-1.fna.fbcdn.net/v/t34.0-12/18035702_812546192233877_77731902_n.png?oh=9a284eb834e301d9117a2849a14187b3&oe=58F96985)
 
