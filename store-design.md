@@ -1,5 +1,5 @@
-
-`{
+```js
+{
   userInfo:{
     id: integer,
     icon:string,
@@ -25,4 +25,4 @@ userReservations:[
 		    ...
 		]
 }
-`
+```
